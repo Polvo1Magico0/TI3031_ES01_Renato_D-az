@@ -1,0 +1,56 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 50px 1fr 1fr 1fr 1fr 1fr;
+    border-color: black ;
+}
+
+.navbar{
+    display: flex;
+    grid-column: 1/3;
+    grid-row: 1/2;
+    background-color: bisque;
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}
+
+
+.nombre_p{
+    display: flex;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: aqua;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.imagen_p{
+    display: flex;
+    grid-column: 2/3;
+    grid-row: 2/3;
+    background-color: blueviolet;
+    align-items: center;
+}
+.biografia{
+    display: flex;
+    background-color: aquamarine;
+    grid-column: 1/3;
+    grid-row: 3/4;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+
+.services{
+    grid-column: 1/3;
+    grid-row: 4/5;
+    background-color: brown;
+}
+
+
+.contacto{
+    grid-column: 1/3;
+    grid-row: 5/6;
+    background-color: blue;
+}
